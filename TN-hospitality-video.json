@@ -1,0 +1,34 @@
+{
+  "prompt_framework": "SCALE_VIDEO",
+  "S_subject": {
+    "primary": "Warm, welcoming Tamil family and traditional hosts",
+    "details": "Wearing vibrant Kanjeevaram silk sarees with fresh jasmine flowers (mallipoo) in their hair and traditional gold temple jewelry, men in crisp white veshtis with gold-bordered angavastram shawls",
+    "motion_and_expression": "Natural, fluid movement with radiant smiles, warm eye contact, and graceful posture"
+  },
+  "C_composition": {
+    "shot_type": "Sweeping cinematic wide long shot (full-body framing)",
+    "camera_movement": "Slow, smooth dolly-in push starting wide across the courtyard and gliding steadily toward the welcoming hosts, subtle gimbal stabilization",
+    "framing": "Rule of thirds, placing the hosts in the lower foreground/midground while showcasing the towering architectural scale behind them",
+    "aspect_ratio_and_fps": "16:9 widescreen, 24fps cinematic film cadence, deep focus"
+  },
+  "A_action": {
+    "primary_gesture": "Traditional South Indian hospitality welcome in motion",
+    "sequence_of_motion": "Hosts step forward gently at the temple courtyard entrance, pressing palms together in a respectful 'Vanakkam' greeting while bowing slightly; one host tilts a brass platter (thambulam) holding fresh marigolds, kumkum, and a flickering brass oil lamp (kuthuvilakku) whose flame sways softly in the morning breeze",
+    "ambient_motion": "Silk saree pleats fluttering lightly, drifting wisps of temple incense smoke, pigeons taking flight in the distant upper frame"
+  },
+  "L_location": {
+    "setting": "Iconic cultural heritage landscape of Tamil Nadu, India",
+    "elements": "A towering, ornate Dravidian temple gopuram (gateway tower) covered in colorful intricate sculptures rising in the background, flanked by carved Chettinad wooden pillars, terracotta roofs, and intricate white rice-flour Kolam art on the sunlit stone courtyard",
+    "atmosphere": "Lively, sacred, and deeply inviting cultural sanctuary at dawn"
+  },
+  "E_execution_and_audio": {
+    "visual_style": "High-end destination tourism commercial cinematography, glossy travel campaign look",
+    "lighting_and_color": "Golden hour early morning sunlight casting warm amber rays and soft volumetric light through incense haze; rich palette of marigold orange, emerald green, royal silk gold, and warm sandstone",
+    "audio_and_musical_background": {
+      "music_style": "Uplifting, soulful Carnatic-cinematic fusion score, dialogues in tamil",
+      "instrumentation": "Melodic nadaswaram and bamboo bansuri flute leads, gentle veena plucks, warm orchestral strings swelling gradually, supported by rhythmic thavil and mridangam percussion",
+      "ambient_sound_design": "Subtle distant temple bells chiming softly, gentle morning breeze, faint birdsong, and the soft rustle of silk"
+    }
+  },
+  "compiled_video_prompt_string": "Cinematic wide long shot tourism commercial video capturing authentic South Indian hospitality in Tamil Nadu. Slow, smooth dolly-in camera movement across a sunlit stone courtyard decorated with intricate white Kolam patterns. In the foreground, a welcoming Tamil family dressed in vibrant Kanjeevaram silk sarees with jasmine flowers and crisp white veshtis step forward, pressing their palms together in a warm 'Vanakkam' greeting while holding a brass platter with marigolds and a flickering oil lamp. Behind them rises a towering, ornate Dravidian temple gopuram and carved Chettinad wooden pillars bathed in golden hour morning light with drifting incense smoke. Accompanied by an uplifting Carnatic-cinematic fusion musical score featuring melodic flute, veena, swelling strings, rhythmic mridangam, and soft distant temple bells, 24fps, photorealistic, high-end travel campaign aesthetic."
+}

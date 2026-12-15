@@ -1,0 +1,34 @@
+{
+  "prompt_framework": "SCALE_VIDEO",
+  "S_subject": {
+    "primary": "Bharatanatyam classical dancer and traditional master artisans",
+    "details": "A graceful Bharatanatyam dancer in a vibrant crimson and gold Kanjeevaram silk costume with intricate temple jewelry and ankle bells (salangai), alongside master sculptors chiseling Chola-style stone/bronze art and weavers working on traditional wooden silk looms",
+    "motion_and_expression": "Fluid, rhythmic classical dance movements, expressive mudra hand gestures, and focused artisanal craftsmanship"
+  },
+  "C_composition": {
+    "shot_type": "Sweeping panoramic wide long shot (full-body and environmental scale)",
+    "camera_movement": "Smooth, majestic aerial-to-ground crane glide moving forward across a sunlit stone temple courtyard, revealing monumental architecture and natural horizons",
+    "framing": "Layered foreground-to-background depth placing cultural arts in the lower midground while monumental heritage towers and misty hills command the upper frame",
+    "aspect_ratio_and_fps": "16:9 widescreen, 24fps cinematic film cadence, deep focus"
+  },
+  "A_action": {
+    "primary_activity": "Living cultural arts, classical dance performance, and heritage craftsmanship",
+    "sequence_of_motion": "The Bharatanatyam dancer performs an expressive rhythmic sequence with crisp footwork and graceful arm extensions on an open stone mandapam, while nearby artisans shape intricate bronze sculptures and pass golden zari shuttles across wooden silk looms",
+    "ambient_motion": "Silk pleats billowing smoothly, sparks of sunlit dust rising from carved stone, ocean waves crashing gently near distant shore temples, and mist drifting across lush green hills"
+  },
+  "L_location": {
+    "setting": "Iconic heritage, coastal, and natural landscapes of Tamil Nadu, India",
+    "elements": "Monumental Chola-era granite temple architecture with towering carved vimana (inspired by Thanjavur Brihadeeswarar Temple) and coastal rock-cut shore temples of Mahabalipuram beside the Bay of Bengal, transitioning toward misty emerald tea plantations of the Nilgiri hills in the far distance",
+    "atmosphere": "Majestic, timeless, spiritually rich, and vibrant celebration of Tamil culture and natural beauty"
+  },
+  "E_execution_and_audio": {
+    "visual_style": "High-end destination tourism commercial cinematography, luxury travel campaign aesthetic",
+    "lighting_and_color": "Golden hour sunrise casting warm amber rays across ancient granite carvings, glinting off bronze sculptures and gold zari silk; rich palette of crimson, antique bronze, sunlit sandstone, emerald green, and coastal sapphire blue",
+    "audio_and_musical_background": {
+      "music_style": "Grand, soul-stirring Carnatic-cinematic orchestral fusion",
+      "instrumentation": "Expressive veena and bamboo bansuri flute leads, rhythmic mridangam and konnakol percussion accents matching the dancer's footwork, backed by sweeping cinematic strings",
+      "ambient_sound_design": "Crisp rhythmic chime of the dancer's salangai ankle bells, gentle chisel taps on stone, distant rolling ocean waves, and soft morning wind"
+    }
+  },
+  "compiled_video_prompt_string": "Cinematic wide long shot destination tourism commercial video showcasing the living culture, classical arts, and majestic landscapes of Tamil Nadu without hospitality tropes. Smooth, sweeping crane camera glide across a sunlit stone mandapam courtyard where a graceful Bharatanatyam dancer in a crimson and gold silk costume performs expressive classical movements and mudras, flanked by master artisans sculpting Chola bronzes and weaving golden zari Kanjeevaram silk. Rising in the background are monumental carved granite temple towers inspired by Thanjavur and Mahabalipuram shore temples beside ocean waves, with misty emerald Nilgiri tea hills along the distant horizon. Bathed in golden hour sunrise light, accompanied by a grand Carnatic-cinematic fusion score featuring veena, bansuri flute, rhythmic mridangam percussion, sweeping strings, and the crisp chime of ankle bells, 24fps, photorealistic, high-end travel campaign aesthetic."
+}

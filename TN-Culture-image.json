@@ -1,0 +1,30 @@
+{
+  "prompt_framework": "SCALE",
+  "S_subject": {
+    "primary": "Bharatanatyam classical dancer and skilled traditional artisans",
+    "details": "A graceful Bharatanatyam dancer in a vibrant crimson and gold Kanjeevaram silk costume with intricate temple jewelry and ankle bells (salangai), alongside master bronze sculptors and silk weavers working on traditional wooden looms",
+    "expressions_and_poise": "Deep artistic concentration, poised mudra hand gestures, serene and expressive classical grace"
+  },
+  "C_composition": {
+    "shot_type": "Sweeping panoramic wide long shot (full-body and environmental scale)",
+    "camera_angle": "Low-to-eye-level wide perspective emphasizing the monumental scale of heritage architecture and lush landscapes",
+    "framing": "Layered foreground-to-background composition placing cultural artistry in the foreground against iconic architectural and natural landmarks",
+    "depth_of_field": "Deep focus across all planes so both intricate foreground craftsmanship and distant monuments remain sharp"
+  },
+  "A_action": {
+    "primary_activity": "Living cultural arts, classical dance performance, and traditional craftsmanship",
+    "details": "The Bharatanatyam dancer mid-pose in an expressive classical stance (aramandi) on an open stone mandapam courtyard, while artisans shape intricate Chola-style bronze sculptures and weave golden zari threads into rich silk fabrics"
+  },
+  "L_location": {
+    "setting": "Multi-layered heritage and natural landscape of Tamil Nadu, India",
+    "elements": "Monumental Chola-era granite temple architecture with towering carved vimana (like Thanjavur Brihadeeswarar Temple) and coastal rock-cut shore temples of Mahabalipuram meeting the Bay of Bengal waves, transitioning toward misty emerald tea plantations of the Nilgiri hills in the far horizon",
+    "atmosphere": "Timeless, majestic, spiritually rich, and vibrant celebration of living heritage"
+  },
+  "E_execution_aesthetic": {
+    "style": "High-end destination tourism advertisement photography, National Geographic editorial meets luxury travel campaign",
+    "lighting": "Dramatic golden hour sunrise casting warm amber rays across ancient granite carvings, glinting off bronze sculptures and gold zari silk threads",
+    "color_palette": "Rich crimson, antique bronze, sunlit sandstone gold, deep emerald green, and coastal sapphire blue",
+    "camera_specs": "Shot on 35mm full-frame sensor, 24mm wide-angle lens, f/9 aperture, rich dynamic range, ultra-detailed textures, photorealistic, 8k resolution, magazine campaign quality"
+  },
+  "compiled_prompt_string": "Wide long shot destination tourism advertisement photograph showcasing the rich culture, classical arts, and heritage of Tamil Nadu without hospitality tropes. In the foreground on a sunlit stone mandapam courtyard, a graceful Bharatanatyam dancer in a vibrant crimson and gold silk costume holds an expressive classical mudra pose, flanked by master artisans crafting Chola-style bronze sculptures and weaving golden zari Kanjeevaram silk. Rising majestically in the background are monumental carved granite temple towers inspired by Thanjavur and Mahabalipuram shore temples beside the ocean, with misty emerald Nilgiri tea hills along the distant horizon. Bathed in dramatic golden hour sunrise light, ultra-detailed textures, rich vibrant colors, shot on 24mm wide-angle lens, f/9, photorealistic, editorial travel campaign aesthetic."
+}

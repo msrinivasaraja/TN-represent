@@ -1,0 +1,30 @@
+{
+  "prompt_framework": "SCALE",
+  "S_subject": {
+    "primary": "Warm, welcoming Tamil family and traditional hosts",
+    "details": "Wearing authentic, vibrant South Indian attire—women in traditional Kanjeevaram silk sarees with jasmine flowers (mallipoo) in their hair and classic gold temple jewelry, men in crisp white veshtis with angavastram shawls",
+    "expressions": "Genuine, radiant smiles, warm eye contact, exuding cultural pride and grace"
+  },
+  "C_composition": {
+    "shot_type": "Expansive wide long shot (full-body framing)",
+    "camera_angle": "Eye-level, slightly sweeping perspective to capture both the hosts and the grand architectural scale",
+    "framing": "Rule of thirds, placing the welcoming hosts in the lower foreground/midground while allowing the towering heritage structures to dominate the background",
+    "depth_of_field": "Deep focus, keeping both the human subjects and the intricate architectural details crisp and clear"
+  },
+  "A_action": {
+    "primary_gesture": "Traditional South Indian hospitality welcome",
+    "details": "Hosts standing at the entrance courtyard with palms pressed together in a respectful 'Vanakkam' greeting, one host holding a traditional brass platter (thambulam) adorned with fresh marigold flowers, kumkum, and a brass oil lamp (kuthuvilakku)"
+  },
+  "L_location": {
+    "setting": "Iconic cultural heritage landscape of Tamil Nadu, India",
+    "elements": "An ornate, towering Dravidian temple gopuram (gateway tower) covered in colorful intricate sculptures in the background, paired with traditional Chettinad-style carved wooden pillars, terracotta tiled roofs, and intricate white rice-flour Kolam patterns drawn on the stone courtyard floor",
+    "atmosphere": "Lively yet serene cultural sanctuary, subtle wisps of temple incense smoke drifting in the air"
+  },
+  "E_execution_aesthetic": {
+    "style": "High-end destination tourism advertisement photography, glossy editorial campaign look",
+    "lighting": "Golden hour early morning sunlight, casting a warm, rich amber glow across the sandstone carvings and silk fabrics, creating soft, natural rim lighting",
+    "color_palette": "Rich, vibrant, and inviting—terracotta reds, marigold yellows, emerald greens, royal silk golds, and warm sunlit sandstone",
+    "camera_specs": "Shot on 35mm full-frame sensor, 24mm wide-angle lens, f/8 aperture, ultra-detailed textures, natural color grading, photorealistic, 8k resolution, magazine cover quality"
+  },
+  "compiled_prompt_string": "Wide long shot tourism advertisement photograph capturing authentic South Indian hospitality in Tamil Nadu. In the courtyard foreground, a welcoming Tamil family dressed in vibrant Kanjeevaram silk sarees with jasmine flowers and crisp white veshtis offer a warm 'Vanakkam' greeting with pressed palms, holding a traditional brass platter with marigolds and a lit brass lamp. Intricate white Kolam art decorates the stone floor at their feet. Rising majestically in the background is a towering, ornate Dravidian temple gopuram alongside carved Chettinad wooden pillars. Bathed in rich golden hour morning sunlight with soft incense haze, ultra-detailed textures, vibrant editorial color grading, shot on 24mm wide-angle lens, f/8, photorealistic, high-end travel campaign aesthetic."
+}
